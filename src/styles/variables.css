@@ -1,0 +1,12 @@
+:root {
+  --color-bg: #f6f8fb;
+  --color-surface: #ffffff;
+  --color-text: #172026;
+  --color-muted: #5a6672;
+  --color-border: #d8e0e8;
+  --color-primary: #1d4ed8;
+  --color-success: #1f9d55;
+  --shadow-soft: 0 12px 32px rgb(23 32 38 / 8%);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+}
